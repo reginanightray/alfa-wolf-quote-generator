@@ -1,0 +1,80 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: auto;
+  color: #fff;
+  font-size: 32px;
+  background-color: #000;
+  background-image: url("../images/wolf-bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  inline-size: 100%;
+  min-inline-size: 1440px;
+}
+
+.header {
+  padding: 90px 132px;
+}
+
+.title {
+  font-family: "IBM Plex Mono", sans-serif;
+  font-weight: normal;
+  font-size: 72px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quote-card {
+  display: flex;
+  flex-direction: column;
+  gap: 39px;
+  border-radius: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.85);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  inline-size: 572px;
+}
+
+.quote-card__text {
+  display: inline-block;
+  padding: 69px 69px 0 69px;
+  color: #fff;
+  font-family: "EBGaramond", serif;
+  transition: opacity 0.3s ease;
+}
+
+.quote-card__actions {
+  display: flex;
+  justify-content: center;
+  margin: 0 34px;
+  border-top: 2px solid #828ea6;
+}
+
+.change-button {
+  margin: 30px 0 36px;
+  color: #828ea6;
+  font-family: "JetBrainsMono", sans-serif;
+  text-transform: uppercase;
+  background-color: transparent;
+  transition: all 0.3s ease;
+  min-inline-size: 234px;
+}
+.change-button:hover {
+  color: #a0b0c4;
+  transform: translateY(-2px);
+}
+
+.change-button:active {
+  transform: translateY(0);
+}
